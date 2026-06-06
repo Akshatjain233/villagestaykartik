@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>DOMITUR | Luxury Travel in Portugal</title>
+  <meta name="description" content="Discover Portugal through custom-designed luxury journeys, world-class golf, nature experiences, wine tours, and bespoke events with Domitur.">
+  <meta name="keywords" content="Portugal, Luxury Travel, Bespoke Journeys, Golf Tours, Nature Travel, Wine Tasting, Domitur">
+  <meta name="author" content="Domitur">
+  
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22 width=%22100%22 height=%22100%22><text y=%220.9em%22 font-size=%2290%22>🏰</text></svg>">
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR DOT -->
+  <div class="custom-cursor" id="customCursor"></div>
+
+  <!-- FIXED NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-left"></div>
+    
+    <div class="logo-container">
+      <a href="#hero" class="logo-link" id="logoLink">
+        <span class="logo-title">DOMITUR</span>
+        <span class="logo-subtitle">TRAVEL</span>
+      </a>
+    </div>
+    
+    <div class="nav-right">
+      <button class="en-pill" id="enPill" aria-label="Language Selector">EN</button>
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Open Menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line middle"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- FULL SCREEN OVERLAY MENU -->
+  <div class="menu-overlay" id="menuOverlay">
+    <div class="overlay-header">
+      <span class="overlay-logo">DOMITUR</span>
+      <button class="close-btn" id="closeBtn" aria-label="Close Menu">&times;</button>
+    </div>
+    
+    <nav class="overlay-nav" id="overlayNav">
+      <a href="#hero" class="overlay-link" data-index="0">Home</a>
+      <a href="#journey" class="overlay-link" data-index="1">Our Story</a>
+      <a href="#journey" class="overlay-link" data-index="2">Journeys</a>
+      <a href="#services" class="overlay-link" data-index="3">Destinations</a>
+      <a href="#services" class="overlay-link" data-index="4">Contact</a>
+    </nav>
+    
+    <div class="overlay-footer">
+      <div class="social-links">
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link">INSTAGRAM</a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" class="social-link">FACEBOOK</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link">LINKEDIN</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <header class="hero" id="hero">
+    <div class="hero-bg-container" id="heroBgContainer">
+      <div class="hero-bg" id="heroBg"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title" id="heroTitle">
+        <span>An encounter designed</span>
+        <span>just for you</span>
+      </h1>
+      
+      <!-- Journeys Pill inside Hero -->
+      <a href="#journey" class="hero-journeys-btn" id="heroJourneysBtn">
+        <span>Journeys</span>
+        <div class="mini-hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </a>
+      
+      <!-- Scroll Cue (Text "scroll" + vertical line) -->
+      <div class="scroll-cue" id="scrollCue">
+        <span class="scroll-cue-text">scroll</span>
+        <div class="scroll-cue-line">
+          <div class="scroll-cue-bar"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- JOURNEY PARALLAX SECTION -->
+    <div class="journey-section" id="journey">
+      <div class="journey-sticky" id="journeySticky">
+        <div class="journey-bg-container" id="journeyBgContainer">
+          <div class="journey-bg" id="journeyBg"></div>
+        </div>
+        <div class="journey-overlay" id="journeyOverlay"></div>
+        <div class="journey-content">
+          <h2 class="journey-heading" id="journeyHeading">
+            Journey Through / Portugal
+          </h2>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICES SLIDER SECTION -->
+    <section class="services-section" id="services">
+      <div class="services-title-wrapper">
+        <h2 class="services-title" id="servicesTitle">Indulge in</h2>
+      </div>
+      
+      <div class="services-grid">
+        <!-- LEFT COLUMN: Bespoke services list & details -->
+        <div class="services-left" id="servicesLeft">
+          <div class="services-list-container">
+            <span class="service-list-dot" id="serviceListDot"></span>
+            <ul class="services-list" id="servicesList">
+              <li class="service-item active" data-slide="0">Luxury Travel</li>
+              <li class="service-item" data-slide="1">Golf</li>
+              <li class="service-item" data-slide="2">Nature Tours</li>
+              <li class="service-item" data-slide="3">Wine Tours</li>
+              <li class="service-item" data-slide="4">Sports & Events</li>
+            </ul>
+          </div>
+          
+          <div class="service-card" id="serviceCard">
+            <p class="service-description" id="serviceDescription">
+              Domitur offers fully personalised luxury travel in Portugal, where customisation and in-depth destination knowledge are at the heart of every experience.
+            </p>
+            <button class="learn-more-btn" id="learnMoreBtn">learn more &rarr;</button>
+          </div>
+        </div>
+        
+        <!-- RIGHT COLUMN: Bespoke image slider & navigation -->
+        <div class="services-right" id="servicesRight">
+          <div class="image-card-container">
+            <!-- Left Navigation Arrow -->
+            <button class="slider-arrow prev" id="sliderPrev" aria-label="Previous Slide">&lsaquo;</button>
+            
+            <div class="image-card">
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80" alt="Luxury Travel in Portugal" class="slider-image" id="sliderImage" loading="lazy">
+            </div>
+            
+            <!-- Right Navigation Arrow -->
+            <button class="slider-arrow next" id="sliderNext" aria-label="Next Slide">&rsaquo;</button>
+          </div>
+          
+          <!-- Slider Dot Indicators -->
+          <div class="slider-indicators" id="sliderIndicators">
+            <span class="slider-indicator-dot active" data-slide="0" style="width: 20px;"></span>
+            <span class="slider-indicator-dot" data-slide="1" style="width: 6px;"></span>
+            <span class="slider-indicator-dot" data-slide="2" style="width: 6px;"></span>
+            <span class="slider-indicator-dot" data-slide="3" style="width: 6px;"></span>
+            <span class="slider-indicator-dot" data-slide="4" style="width: 6px;"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="testimonials-overlay"></div>
+      <div class="testimonials-content">
+        <h2 class="testimonials-title" id="testimonialsTitle">Unforgettable Moments</h2>
+        
+        <div class="testimonials-grid" id="testimonialsGrid">
+          <!-- Testimonial 1: Lisa (Left column, entry transition) -->
+          <div class="testimonial-card card-left">
+            <p class="testimonial-quote">
+              "Just wanted to say a BIG thank you for making sure D.'s birthday was not only recognized but celebrated. The hospitality was so very special and the celebration with cake and singing and special wine really meant a lot to all of us. Thank you!!"
+            </p>
+            <p class="testimonial-attribution">&mdash; Lisa, Tour Operator</p>
+          </div>
+          
+          <!-- Testimonial 2: Tamara (Right column, entry transition) -->
+          <div class="testimonial-card card-right">
+            <p class="testimonial-quote">
+              "Dear Isabel, dear Cristina, heartfelt thanks for the wonderful organization. My team is absolutely thrilled &mdash; everyone was incredibly friendly, everything was fantastically organized, and they were surrounded by such kind and caring people."
+            </p>
+            <p class="testimonial-attribution">&mdash; Tamara, Tour Operator</p>
+          </div>
+          
+          <!-- Testimonial 3: David & Sarah (Left column, entry transition, staggered delay) -->
+          <div class="testimonial-card card-left staggered">
+            <p class="testimonial-quote">
+              "My wife and I went on Domitur's Best Cycling Tour in the Algarve in early June. From start to finish, it was a wonderful experience in all respects &mdash; we were looked after at every step of the way."
+            </p>
+            <p class="testimonial-attribution">&mdash; David &amp; Sarah, Final client feedback</p>
+          </div>
+          
+          <!-- Testimonial 4: Michael R (Right column, entry transition, staggered delay) -->
+          <div class="testimonial-card card-right staggered">
+            <p class="testimonial-quote">
+              "Excellent logistics planning, great choice of hotels and local support team in Portugal. Every detail was handled with care and professionalism. Could not have asked for better."
+            </p>
+            <p class="testimonial-attribution">&mdash; Michael R., Final client feedback</p>
+          </div>
+        </div>
+    </section>
+
+    <!-- READY TO EXPLORE BANNER -->
+    <section class="explore-banner-section" id="exploreBanner">
+      <h2 class="explore-banner-title" id="exploreBannerTitle">Ready to explore / Portugal?</h2>
+    </section>
+
+    <!-- DESTINATIONS MAP SECTION -->
+    <section class="destinations-section" id="destinations">
+      <div class="destinations-grid-container">
+        <!-- Left Column: Heading, Subtext, Button -->
+        <div class="destinations-left">
+          <h2 class="destinations-title" id="destinationsTitle">Destinations</h2>
+          <p class="destinations-subtext" id="destinationsSubtext">
+            Every corner of Portugal is a place where unforgettable experiences await. Are you ready for an unforgettable encounter?
+          </p>
+          <a href="#services" class="explore-map-btn" id="exploreMapBtn">explore map</a>
+        </div>
+        
+        <!-- Right Column: Interactive Map -->
+        <div class="destinations-right">
+          <div class="map-container" id="mapContainer">
+            <svg viewBox="0 0 350 580" class="portugal-map-svg" id="portugalMapSvg" aria-label="Interactive Map of Portugal">
+              <!-- Inset Box for Azores -->
+              <rect x="15" y="140" width="165" height="150" fill="none" stroke="rgba(30,35,80,0.08)" stroke-width="1" stroke-dasharray="4,4" />
+              <text x="25" y="160" font-family="var(--font-body)" font-size="9px" fill="rgba(30,35,80,0.35)" letter-spacing="0.1em">AZORES</text>
+              
+              <!-- Inset Box for Madeira -->
+              <rect x="15" y="420" width="105" height="85" fill="none" stroke="rgba(30,35,80,0.08)" stroke-width="1" stroke-dasharray="4,4" />
+              <text x="25" y="440" font-family="var(--font-body)" font-size="9px" fill="rgba(30,35,80,0.35)" letter-spacing="0.1em">MADEIRA</text>
+
+              <!-- MAINLAND REGIONS -->
+              <!-- Norte Region -->
+              <path id="region-norte" class="map-region" data-name="Norte" d="M 140,50 L 250,50 L 260,110 L 240,200 L 140,200 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              
+              <!-- Centro Region -->
+              <path id="region-centro" class="map-region" data-name="Centro" d="M 140,200 L 240,200 L 250,270 L 230,330 L 170,330 L 110,330 L 120,270 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              
+              <!-- Lisboa Region -->
+              <path id="region-lisboa" class="map-region" data-name="Lisboa &amp; Vale do Tejo" d="M 110,330 L 170,330 L 170,390 L 110,390 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              
+              <!-- Alentejo Region -->
+              <path id="region-alentejo" class="map-region" data-name="Alentejo" d="M 170,330 L 250,330 L 260,470 L 150,470 L 170,390 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              
+              <!-- Algarve Region -->
+              <path id="region-algarve" class="map-region" data-name="Algarve" d="M 150,470 L 250,470 L 240,510 L 140,510 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+
+              <!-- MADEIRA ISLANDS -->
+              <path id="island-madeira-1" class="map-region" data-name="Madeira" d="M 60,460 a 10,5 0 1,0 20,0 a 10,5 0 1,0 -20,0 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              <path id="island-madeira-2" class="map-region" data-name="Madeira (Porto Santo)" d="M 85,470 a 5,3 0 1,0 10,0 a 5,3 0 1,0 -10,0 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+
+              <!-- AZORES ISLANDS -->
+              <path id="island-azores-1" class="map-region" data-name="Azores (Corvo)" d="M 35,180 a 5,3 0 1,0 10,0 a 5,3 0 1,0 -10,0 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              <path id="island-azores-2" class="map-region" data-name="Azores (Flores)" d="M 46,190 a 4,2 0 1,0 8,0 a 4,2 0 1,0 -8,0 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              <path id="island-azores-3" class="map-region" data-name="Azores (Graciosa)" d="M 61,195 a 4,2 0 1,0 8,0 a 4,2 0 1,0 -8,0 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              <path id="island-azores-4" class="map-region" data-name="Azores (Terceira)" d="M 75,205 a 5,3 0 1,0 10,0 a 5,3 0 1,0 -10,0 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              <path id="island-azores-5" class="map-region" data-name="Azores (São Jorge)" d="M 91,210 a 4,2 0 1,0 8,0 a 4,2 0 1,0 -8,0 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              <path id="island-azores-6" class="map-region" data-name="Azores (Pico)" d="M 103,225 a 7,4 0 1,0 14,0 a 7,4 0 1,0 -14,0 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              <path id="island-azores-7" class="map-region" data-name="Azores (Faial)" d="M 119,235 a 6,3 0 1,0 12,0 a 6,3 0 1,0 -12,0 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              <path id="island-azores-8" class="map-region" data-name="Azores (São Miguel)" d="M 139,250 a 6,3 0 1,0 12,0 a 6,3 0 1,0 -12,0 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+              <path id="island-azores-9" class="map-region" data-name="Azores (Santa Maria)" d="M 156,260 a 4,2 0 1,0 8,0 a 4,2 0 1,0 -8,0 Z" fill="#ffffff" stroke="#c8c0b0" stroke-width="1" />
+            </svg>
+          </div>
+        </div>
+      </div>
+      
+      <!-- TOOLTIP ELEMENT -->
+      <div class="map-tooltip" id="mapTooltip"></div>
+    </section>
+
+    <!-- MEMBERSHIPS SECTION -->
+    <section class="memberships-section" id="memberships">
+      <h2 class="memberships-title" id="membershipsTitle">Memberships</h2>
+      <div class="memberships-row" id="membershipsRow">
+        <!-- Logo 1: XO Private -->
+        <div class="partner-logo">
+          <span class="logo-xo-box">XO</span>
+          <span class="logo-xo-text">PRIVATE</span>
+        </div>
+        <!-- Logo 2: Travelife Partner -->
+        <div class="partner-logo">
+          <span class="logo-bold">Travelife</span>
+          <span class="logo-light">PARTNER</span>
+        </div>
+        <!-- Logo 3: IAGT Global Golf Tourism Organisation -->
+        <div class="partner-logo">
+          <span class="logo-bold">IAGTO</span>
+          <span class="logo-sub">GOLF TOURISM</span>
+        </div>
+        <!-- Logo 4: Turismo de Lisboa -->
+        <div class="partner-logo">
+          <span class="logo-serif">turismo de</span>
+          <span class="logo-bold">Lisboa</span>
+        </div>
+        <!-- Logo 5: Turismo de Cascais -->
+        <div class="partner-logo">
+          <span class="logo-serif">turismo de</span>
+          <span class="logo-bold">Cascais</span>
+        </div>
+        <!-- Logo 6: Visit Alentejo Portugal -->
+        <div class="partner-logo">
+          <span class="logo-light">visit</span>
+          <span class="logo-bold">Alentejo</span>
+        </div>
+        <!-- Logo 7: Associação Turismo do Algarve -->
+        <div class="partner-logo">
+          <span class="logo-bold">Algarve</span>
+          <span class="logo-sub">TURISMO</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER BANNER -->
+    <section class="newsletter-section" id="newsletter">
+      <div class="newsletter-banner" id="newsletterBanner">
+        <div class="newsletter-left">
+          <h3 class="newsletter-heading">Sign up to receive our official newsletter</h3>
+        </div>
+        <div class="newsletter-right">
+          <button class="newsletter-btn" id="newsletterBtn">subscribe newsletter</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer" id="footer">
+    <div class="footer-top-row" id="footerTopRow">
+      <a href="tel:+351289000000" class="footer-item">
+        <span class="footer-icon">📞</span>
+        <span class="footer-label">Contact</span>
+      </a>
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="footer-item">
+        <span class="footer-icon">📷</span>
+        <span class="footer-label">Instagram</span>
+      </a>
+      <a href="https://facebook.com" target="_blank" rel="noopener" class="footer-item">
+        <span class="footer-icon" style="font-weight: bold; font-family: sans-serif;">f</span>
+        <span class="footer-label">Facebook</span>
+      </a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer-item">
+        <span class="footer-icon" style="font-weight: bold; font-family: sans-serif;">in</span>
+        <span class="footer-label">LinkedIn</span>
+      </a>
+    </div>
+    
+    <div class="footer-bottom-row">
+      <!-- Badge Left -->
+      <div class="footer-badge-col">
+        <a href="https://www.livrodereclamacoes.pt" target="_blank" rel="noopener" class="complaints-badge" aria-label="Livro de Reclamações">
+          <div class="badge-circle">
+            <span class="badge-line1">LIVRO DE</span>
+            <span class="badge-line2">RECLAMAÇÕES</span>
+          </div>
+        </a>
+      </div>
+      
+      <!-- Copyright Center -->
+      <div class="footer-copy-col">
+        <p class="copyright-text">Domitur Travel DMC 2026. All rights reserved.</p>
+      </div>
+      
+      <!-- Links Right -->
+      <div class="footer-links-col">
+        <a href="#" class="legal-link">Change Cookie Consent</a>
+        <a href="#" class="legal-link">Privacy Policy</a>
+        <a href="#" class="legal-link">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BOTTOM CONTACT PILL (Bottom Right) -->
+  <a href="#services" class="floating-contact-btn" id="floatingContactBtn">Contact us</a>
+
+  <!-- Main scripts -->
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
