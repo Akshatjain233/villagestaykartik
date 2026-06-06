@@ -293,8 +293,8 @@
   left: 0;
   width: 100%;
   height: 100%;
-  /* negative inset to avoid exposing edges during translation */
-  inset: -15%;
+  /* negative vertical inset for parallax, full width horizontally */
+  inset: -10% 0;
   will-change: transform;
 }
 
@@ -472,7 +472,7 @@
   position: absolute;
   width: 100%;
   height: 100%;
-  inset: -15%;
+  inset: -10% 0;
   will-change: transform;
 }
 
